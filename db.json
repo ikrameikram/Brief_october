@@ -1,0 +1,39 @@
+{
+  "startups": [
+    {
+      "id": 1,
+      "nom": "GreenTech",
+      "categorie": "Énergie",
+      "ville": "Casablanca",
+      "image": "/assets/startups/greentech.png"
+    },
+    {
+      "id": 2,
+      "nom": "EduPlus",
+      "categorie": "Éducation",
+      "ville": "Rabat",
+      "image": "/assets/startups/eduplus.png"
+    },
+    {
+      "id": 3,
+      "nom": "HealthNow",
+      "categorie": "Santé",
+      "ville": "Marrakech",
+      "image": "/assets/startups/healthnow.png"
+    },
+    {
+      "id": 4,
+      "nom": "AgriSmart",
+      "categorie": "Agriculture",
+      "ville": "Casablanca",
+      "image": "/assets/startups/agrismart.png"
+    },
+    {
+      "id": 5,
+      "nom": "FinTrack",
+      "categorie": "Finance",
+      "ville": "Tanger",
+      "image": "/assets/startups/fintrack.png"
+    }
+  ]
+}
